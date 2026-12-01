@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 # Compare the Hamiltonian path's two contact self-energies -- the stock
 # selfH_new() (eigen-decomposition) and selfH_dec() (decimation, the one
 # that runs on the GPU) -- on graphene-ribbon and random periodic leads,

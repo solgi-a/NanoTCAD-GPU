@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 # Portable build for NanoTCAD ViDES.
 #
 # Plain POSIX sh, so it also runs where there is no tcsh (Google Colab,

@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """C1 -- NEGF solver (recursive Green's function), CPU vs GPU.
 
 The batched solver is called directly through the native harness with

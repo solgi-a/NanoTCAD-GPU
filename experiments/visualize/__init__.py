@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Device visualization for the experiment reports (optional).
 
 Off by default.  Turn it on with

@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Draw a simulated device from the geometry capture.py recorded.
 
 render(geom, title, plt) returns one matplotlib figure per device:

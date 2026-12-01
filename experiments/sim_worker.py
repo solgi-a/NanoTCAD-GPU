@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Run one scenario of sims.py under the backend the environment selects.
 
     python3 sim_worker.py NAME QUICK(0|1) OUT_JSON

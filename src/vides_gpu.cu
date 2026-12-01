@@ -1,4 +1,7 @@
 // ======================================================================
+//  Copyright (c) 2026, A. Solgi
+//  BSD license, as the rest of ViDES (see src/license.txt).
+//
 //  CUDA backend for the energy-batched Recursive Green's Function sweep.
 //
 //  Strategy

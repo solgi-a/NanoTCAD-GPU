@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Record the geometry of the devices a worker process solves.
 
 Recorder(V) wraps, in the NanoTCAD_ViDES module V,

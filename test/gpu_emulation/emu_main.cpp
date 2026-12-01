@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Run vides_gpu.cu's driver against the stock CPU path on identical input.
  *
  * Both sides are handed the same block-tridiagonal problem and the same

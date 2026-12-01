@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Reproducibility manifest: the machine, the software and the code version.
 
 A timing is only meaningful next to the hardware and libraries that

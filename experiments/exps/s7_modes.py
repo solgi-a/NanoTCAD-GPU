@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """S7 -- whole devices in every execution mode: the proposed method end to end.
 
 Each device runs through the Python API in four processes, one per mode

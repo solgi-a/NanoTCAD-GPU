@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Fortran-ABI zgemm_/zgetrf_/zgetri_ for the emulation test, so the stock
  * ViDES routines (cmatmul.c, cmatinv.c) can run without a real LAPACK.
  * Not part of the shipped library. */

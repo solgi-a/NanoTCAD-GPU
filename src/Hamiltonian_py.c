@@ -1,5 +1,6 @@
 // ======================================================================
 //  Copyright (c) 2011, P.D'Amico, G. Fiori, G. Iannaccone  University of Pisa
+//  Modifications Copyright (c) 2026, A. Solgi
 //  
 //  This file is released under a RESTRICTED LICENSE.
 //  See the file "licenseRESTRICTED.txt" for information on usage and

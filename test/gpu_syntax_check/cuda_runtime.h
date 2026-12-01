@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Minimal stand-in for the CUDA runtime headers.
  *
  * This exists only so that vides_gpu.cu can be type-checked by a plain

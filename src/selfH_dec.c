@@ -1,4 +1,5 @@
 // ======================================================================
+//  Copyright (c) 2026, A. Solgi
 //  See selfH_dec.h.
 //
 //  This file is released under the BSD license, as the rest of ViDES.

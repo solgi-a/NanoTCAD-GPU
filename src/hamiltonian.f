@@ -1,3 +1,4 @@
+c     Modifications Copyright (c) 2026, A. Solgi
       SUBROUTINE hamiltonian( deltae, number, 
      $     H_aux, n_aux, Nc_aux, k_in, skparameters  )
 c     

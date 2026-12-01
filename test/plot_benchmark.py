@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Plot the results of test/benchmark_gpu.py.
 
     python3 test/plot_benchmark.py benchmark_results.json

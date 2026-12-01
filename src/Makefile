@@ -1,3 +1,4 @@
+# Modifications Copyright (c) 2026, A. Solgi
 ifndef GOTOBLAS
 GOTOBLAS = 0
 endif

@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Process-level harness for the experiments suite.
  *
  * Linked against the same compiled objects as the Python module (see

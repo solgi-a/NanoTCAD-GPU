@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Compare the stock selfH_new() (eigen-decomposition / mode matching)
  * with selfH_dec() (Lopez-Sancho decimation) on the same leads.
  * Not part of the shipped library -- see run_selfenergy_check.sh. */

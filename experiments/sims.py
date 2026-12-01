@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Real simulations for the CPU-vs-GPU comparison: the original scripts.
 
 Every scenario here is one of the scripts that ship with ViDES -- the

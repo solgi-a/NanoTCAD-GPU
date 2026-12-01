@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Shared steps / analysis / plots for the experiments built on sims.py
 (R1 tutorials, R2 regression tests, P1 device physics).
 

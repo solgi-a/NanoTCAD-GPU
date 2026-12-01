@@ -1,5 +1,6 @@
 // ======================================================================
 //  Copyright (c) 2004-2010, G. Fiori, G. Iannaccone  University of Pisa
+//  Modifications Copyright (c) 2026, A. Solgi
 //  
 //  This file is released under the BSD license.
 //  See the file "license.txt" for information on usage and

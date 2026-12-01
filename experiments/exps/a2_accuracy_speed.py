@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """A2 -- accuracy vs speed of every backend / self-energy combination on
 one Hamiltonian-path device (H_charge_T, RGF Lake).
 

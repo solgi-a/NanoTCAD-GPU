@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Check that the CUDA NEGF backend reproduces the CPU result.
 
 Both paths run the same recursion; the GPU one just runs it for many

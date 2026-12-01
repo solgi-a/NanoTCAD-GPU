@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Run one device end to end under the backend the environment selects.
 
     python3 worker.py SPEC_JSON REPEAT OUT_JSON

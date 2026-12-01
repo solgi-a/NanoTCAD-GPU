@@ -1,4 +1,5 @@
 // ======================================================================
+//  Copyright (c) 2026, A. Solgi
 //  Contact self-energy for the generic Hamiltonian path (H_charge_T) by
 //  Lopez-Sancho decimation, as an alternative to selfH_new()'s
 //  eigen-decomposition (mode matching).

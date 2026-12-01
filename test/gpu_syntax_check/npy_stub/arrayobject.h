@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Minimal stand-in for numpy/arrayobject.h.
  *
  * Like the CUDA stubs beside it, this exists only so the C sources can be

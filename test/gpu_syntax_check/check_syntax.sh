@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 # Type-check src/vides_gpu.cu on a machine with no CUDA toolkit.
 #
 # nvcc is the real check, but it needs a toolkit that a plain workstation

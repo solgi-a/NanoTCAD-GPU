@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """S4 -- CPU thread scaling of the three CPU kernels.
 
 The CPU paths now spread energies over threads (VIDES_THREADS, default

@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 # Build experiments/native/vides_native.c against the emulated GPU, so the
 # experiments suite can be exercised end to end on a machine with no GPU,
 # no CUDA toolkit and no LAPACK:

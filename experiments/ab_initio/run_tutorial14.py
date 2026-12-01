@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Make the ab-initio Hamiltonian of tutorial 14 (fluorinated 12-AGNR).
 
 Tutorial 14 of the ViDES site (vides.nanotcad.com/vides/documentation/

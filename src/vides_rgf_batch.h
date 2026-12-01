@@ -1,4 +1,7 @@
 // ======================================================================
+//  Copyright (c) 2026, A. Solgi
+//  BSD license, as the rest of ViDES (see src/license.txt).
+//
 //  Energy-batched Recursive Green's Function driver for NanoTCAD ViDES.
 //
 //  The stock code solves the NEGF problem one energy at a time:

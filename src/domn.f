@@ -1,3 +1,4 @@
+c     Modifications Copyright (c) 2026, A. Solgi
 *DECK DOMN 
       SUBROUTINE DOMN(N,B,X,NELT,IA,JA,A,ISYM,  
      $     MATVEC,MSOLVE,  

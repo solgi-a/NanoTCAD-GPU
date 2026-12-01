@@ -1,3 +1,4 @@
+c     Modifications Copyright (c) 2026, A. Solgi
  
       SUBROUTINE SMESSG(NUNIT,IP,NMESS) 
 C     DEFINE THE TEXT OF ERROR MESSAGES.

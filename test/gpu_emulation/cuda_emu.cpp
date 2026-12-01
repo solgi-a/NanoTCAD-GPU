@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Implementation of the CUDA / cuBLAS emulation.  Not shipped. */
 #include "cublas_v2.h"
 #include "emu_linalg.h"

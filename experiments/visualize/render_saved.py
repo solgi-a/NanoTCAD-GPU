@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Draw the devices of saved experiment results, without running anything.
 
     python3 experiments/visualize/render_saved.py experiments/results/R1.json [more.json ...]

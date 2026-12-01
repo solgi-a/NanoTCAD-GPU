@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """S3 -- whole-device speed, CPU vs GPU, with a time breakdown.
 
 Every device path at two sizes, through the Python API, each backend in

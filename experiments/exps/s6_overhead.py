@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """S6 -- per-call GPU overhead: persistent cuBLAS handle and memory pool.
 
 Structures summed over a transverse wave vector (graphene, bilayer, the

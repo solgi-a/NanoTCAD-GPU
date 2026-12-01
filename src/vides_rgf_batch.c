@@ -1,4 +1,7 @@
 // ======================================================================
+//  Copyright (c) 2026, A. Solgi
+//  BSD license, as the rest of ViDES (see src/license.txt).
+//
 //  Reference (CPU) implementation of the energy-batched RGF driver, and
 //  the dispatcher that chooses between it and the CUDA backend.
 //

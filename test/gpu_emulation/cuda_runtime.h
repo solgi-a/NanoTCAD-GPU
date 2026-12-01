@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Executable emulation of the CUDA runtime, for running vides_gpu.cu on a
  * machine with no GPU.  Device memory is host memory; kernel launches are
  * replayed serially over the grid.

@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """S1 -- speed of the NEGF solver (RGF), CPU vs GPU, along each axis.
 
 The batched solver alone, through the native harness, swept along

@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """R1 -- the tutorials in demo/, run as real simulations on CPU and GPU.
 
 Each tutorial script runs end to end, unchanged except as noted in

@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """R2 -- the regression tests in test/, against their stored results.
 
 The scripts behind test/test.py, each checked as the original does --

@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """C4 -- the concurrent execution modes give the same answers.
 
 The proposed method runs the CPU and the GPU at the same time (see

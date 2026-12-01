@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """A1 -- accuracy of the contact self-energy methods vs broadening eta.
 
 The Hamiltonian path has two self-energy methods: the original eigen

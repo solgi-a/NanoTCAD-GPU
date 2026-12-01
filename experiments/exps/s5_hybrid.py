@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """S5 -- CPU+GPU co-execution: one batch split across both, concurrently.
 
 For each problem size the same NB energies are solved four ways:

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Run every CPU-vs-GPU experiment with one command, then show and compare.
 
     python3 experiments/run_all.py            # everything (minutes to tens of minutes)

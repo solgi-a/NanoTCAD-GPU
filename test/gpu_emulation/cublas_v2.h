@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Executable emulation of the cuBLAS calls vides_gpu.cu makes.
  * See cuda_runtime.h in this directory.  Not part of the shipped library. */
 #ifndef VIDES_EMU_CUBLAS_V2_H

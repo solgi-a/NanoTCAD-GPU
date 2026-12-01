@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Shared machinery for the CPU-vs-GPU experiments suite.
 
   - paths and the native process harness (build + run)

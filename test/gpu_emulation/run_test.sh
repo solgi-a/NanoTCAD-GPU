@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 # Execute vides_gpu.cu's driver on the CPU and check it against the stock
 # NEGF path.  Needs no GPU, no CUDA toolkit and no LAPACK.
 #

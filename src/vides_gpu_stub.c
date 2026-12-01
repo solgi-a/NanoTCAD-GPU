@@ -1,4 +1,5 @@
 // ======================================================================
+//  Copyright (c) 2026, A. Solgi
 //  CPU-only stubs for the GPU entry points.
 //
 //  This file is compiled instead of vides_gpu.cu when the tree is built

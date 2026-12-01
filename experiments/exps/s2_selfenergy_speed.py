@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """S2 -- speed of the contact self-energy, every method and backend.
 
   decimation, GPU   batched over energies (vides_decimation_batch_gpu)

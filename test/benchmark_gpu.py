@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """Time the NEGF solve on CPU vs GPU across device sizes.
 
 Each configuration runs in fresh subprocesses -- one with VIDES_GPU=0 and

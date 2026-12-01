@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Minimal stand-in for cublas_v2.h -- see cuda_runtime.h in this
  * directory for why this exists.  Not usable for a real build.
  */

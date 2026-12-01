@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """C3 -- whole devices end to end, CPU vs GPU.
 
 Each device is solved through the public Python API (charge_T / current)

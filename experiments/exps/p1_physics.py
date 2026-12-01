@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """P1 -- device physics: laws every correct NEGF result obeys.
 
 Designed checks whose right answer is known without any reference run,

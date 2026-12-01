@@ -1,3 +1,4 @@
+/* Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt). */
 /* Reference complex linear algebra for the GPU emulation test.
  *
  * Column-major throughout, matching both LAPACK and cuBLAS.  These are

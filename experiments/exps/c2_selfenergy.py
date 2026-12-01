@@ -1,3 +1,4 @@
+# Copyright (c) 2026, A. Solgi. BSD license, as the rest of ViDES (see src/license.txt).
 """C2 -- contact self-energy (Sancho-Rubio decimation), CPU vs GPU.
 
 vides_decimation_batch_cpu (the stock Gzerozero per energy) against the
