@@ -1,0 +1,13 @@
+Silicon nanowire FET from ab-initio data (tutorial 19 of the ViDES site).
+
+The tutorial builds a tight-binding Hamiltonian for a silicon nanowire from
+Quantum ESPRESSO and Wannier90, then simulates a MOSFET on it with ViDES.
+This folder holds that tutorial's output, so the scenario runs without the
+ab-initio codes:
+
+- Wannier2ViDES.H     Hamiltonian in the Wannier basis; only the
+                      interactions between neighbouring supercells are kept
+- wannier_center.xyz  orbital (Wannier centre) coordinates
+- n_Nc.dat            orbitals per slice and number of slices (37, 36)
+
+The scenario that uses it is tut_snw_multiscale in experiments/sims.py (R1).
