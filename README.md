@@ -21,8 +21,8 @@ On Debian or Ubuntu:
 sudo apt-get install git gcc make gfortran python3-dev python3-venv
 python3 -m venv ~/vides-env && source ~/vides-env/bin/activate
 pip install numpy matplotlib
-git clone https://github.com/solgi-a/NANO-TCAD-VIDES-GPU.git
-cd NANO-TCAD-VIDES-GPU
+git clone https://github.com/solgi-a/NanoTCAD-GPU.git
+cd NanoTCAD-GPU
 ./build.sh            # add --gpu for the CUDA backend (needs nvcc)
 export PYTHONPATH="$PWD/src:$PWD"
 ```

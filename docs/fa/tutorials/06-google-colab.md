@@ -23,8 +23,8 @@ Google Colab یک دفترچه (notebook) در اختیارتان می‌گذا�
 ```python
 %cd /content
 !apt-get -qq install -y gfortran > /dev/null
-!git clone -q https://github.com/solgi-a/NANO-TCAD-VIDES-GPU.git
-%cd /content/NANO-TCAD-VIDES-GPU
+!git clone -q https://github.com/solgi-a/NanoTCAD-GPU.git
+%cd /content/NanoTCAD-GPU
 !./build.sh $(nvcc --version > /dev/null 2>&1 && nvidia-smi > /dev/null 2>&1 && echo --gpu) > build.log 2>&1
 !tail -n 2 build.log
 ```
@@ -42,7 +42,7 @@ Google Colab یک دفترچه (notebook) در اختیارتان می‌گذا�
 ```python
 import os, sys
 
-ROOT = "/content/NANO-TCAD-VIDES-GPU"
+ROOT = "/content/NanoTCAD-GPU"
 sys.path[:0] = [ROOT + "/src", ROOT]                  # for this notebook
 os.environ["PYTHONPATH"] = ROOT + "/src:" + ROOT      # for scripts run with !
 
@@ -207,7 +207,7 @@ drive.mount("/content/drive")
 </div>
 
 ```python
-%cd /content/NANO-TCAD-VIDES-GPU/demo
+%cd /content/NanoTCAD-GPU/demo
 !MPLBACKEND=Agg python3 tutorial_GNR.py | tail -n 5
 %cd /content/work
 ```

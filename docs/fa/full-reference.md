@@ -209,9 +209,9 @@ CUDA_ARCH="-arch=sm_75" ./build.sh --gpu
 
 ```python
 !apt-get -qq install -y gfortran
-!git clone -q https://github.com/solgi-a/NANO-TCAD-VIDES-GPU.git /content/NANO-TCAD-VIDES-GPU
-!cd /content/NANO-TCAD-VIDES-GPU && ./build.sh --gpu
-import sys; sys.path.insert(0, '/content/NANO-TCAD-VIDES-GPU/src')
+!git clone -q https://github.com/solgi-a/NanoTCAD-GPU.git /content/NanoTCAD-GPU
+!cd /content/NanoTCAD-GPU && ./build.sh --gpu
+import sys; sys.path.insert(0, '/content/NanoTCAD-GPU/src')
 from NanoTCAD_ViDES import *
 ```
 
