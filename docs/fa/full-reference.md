@@ -6,9 +6,9 @@
 
 > این سند مرجع کامل است. برای معرفی کوتاه، [صفحهٔ اصلی](../../README.md) و برای یادگیری گام‌به‌گام، [آموزش‌ها](tutorials/README.md) را ببینید. [English version](../full-reference.md)
 
-# NanoTCAD ViDES — نسخهٔ پایتون ۳ با حل‌کنندهٔ دسته‌ای NEGF روی CPU و GPU
+# &rlm;NanoTCAD ViDES — نسخهٔ پایتون ۳ با حل‌کنندهٔ دسته‌ای NEGF روی CPU و GPU
 
-**NanoTCAD ViDES** یک حل‌کنندهٔ خودسازگار NEGF (تابع گرین غیرتعادلی) و پواسون برای شبیه‌سازی افزاره‌های نانومقیاس است که پروفسور Gianluca Fiori و پروفسور Giuseppe Iannaccone در دانشگاه پیزا توسعه داده‌اند.
+&rlm;**NanoTCAD ViDES** یک حل‌کنندهٔ خودسازگار NEGF (تابع گرین غیرتعادلی) و پواسون برای شبیه‌سازی افزاره‌های نانومقیاس است که پروفسور Gianluca Fiori و پروفسور Giuseppe Iannaccone در دانشگاه پیزا توسعه داده‌اند.
 
 این نسخه کد اصلی را روی ابزارهای امروزی (Python 3.13، NumPy 2.x و GCC 14) اجرا می‌کند. افزون بر آن، جاروب انرژی NEGF را به‌صورت دسته‌ای انجام می‌دهد که همهٔ هسته‌های CPU و، در صورت تمایل، یک GPU انویدیا را به کار می‌گیرد. نتایج CPU به تعداد رشته‌ها وابسته نیست ([یادداشت تکرارپذیری](#reproducibility) را ببینید). چند اشکال کد قدیمی هم رفع شده و مجموعه‌ای از آزمایش‌ها همهٔ نتایج را روی هر دو سخت‌افزار بررسی می‌کند.
 
@@ -28,7 +28,7 @@
 
 ### تازه: لایهٔ GPU و هم‌روندی
 
-- **NEGF دسته‌ای روی انرژی** (<span dir="ltr">`src/vides_rgf_batch.c/.h`</span>، <span dir="ltr">`src/vides_gpu.cu`</span>). روال بازگشتی روی شمارهٔ بلوک همچنان ترتیبی است و cuBLAS صدها انرژی را یکجا پردازش می‌کند. این قابلیت اختیاری است (<span dir="ltr">`./build.sh --gpu`</span>) و ساخت بدون آن همان کد CPU اصلی است.
+- &rlm;**NEGF دسته‌ای روی انرژی** (<span dir="ltr">`src/vides_rgf_batch.c/.h`</span>، <span dir="ltr">`src/vides_gpu.cu`</span>). روال بازگشتی روی شمارهٔ بلوک همچنان ترتیبی است و cuBLAS صدها انرژی را یکجا پردازش می‌کند. این قابلیت اختیاری است (<span dir="ltr">`./build.sh --gpu`</span>) و ساخت بدون آن همان کد CPU اصلی است.
 - **رشته‌های CPU** (`VIDES_THREADS`). انرژی‌ها میان همهٔ هسته‌ها پخش می‌شوند و هرکدام همان کد اسکالر اصلی را اجرا و نتیجه را در جای خودش می‌نویسد. نتایج با هر تعداد رشته بیت‌به‌بیت با اجرای سریال یکسان است.
 - **تقسیم ترکیبی میان CPU و GPU.** هر دسته بر پایهٔ سرعتی که هر طرف در دسته‌های پیشینِ هم‌شکل نشان داده است، میان GPU و رشته‌های CPU تقسیم می‌شود.
 - **خط لوله.** در حالی که GPU دستهٔ کنونی را حل می‌کند، رشته‌های CPU خودانرژی‌های ویژه‌مقداری دستهٔ بعدی را می‌سازند. این روش فقط وقتی به کار می‌رود که انرژی‌ها بیش از یک دسته باشند و بلوک دست‌کم ۸ اوربیتال داشته باشد. بلوک‌های باریک‌تر از مسیر تقسیم ترکیبی می‌روند (روی T4 سرعت یک بلوک ۲ اوربیتالی <span dir="ltr">0.3x</span> سرعت CPU است و خط لوله همهٔ آن را به GPU می‌فرستاد).
@@ -74,7 +74,7 @@
 | افزاره‌های کامل، در برابر کد اصلی تک‌رشته‌ای CPU | CNT <span dir="ltr">12x</span>، GNR <span dir="ltr">11x</span>، CNT در فضای مُد <span dir="ltr">7.5x</span>، ورقهٔ TMD <span dir="ltr">4-5x</span>، هامیلتونی <span dir="ltr">16x40</span> برابر <span dir="ltr">3x</span>، نانوسیم سیلیکونی <span dir="ltr">2.7x</span>، ورقهٔ دولایه <span dir="ltr">1.9x</span> |
 | آموزش‌ها | ترانزیستور TMD <span dir="ltr">5.2x</span>، ترانزیستور سیلیسنی <span dir="ltr">3.4-4.1x</span>، <span dir="ltr">Id(Vds)</span> گرافن <span dir="ltr">3.5-3.9x</span>؛ آموزش‌های خودسازگار <span dir="ltr">1.0-1.3x</span> |
 
-T4 در محاسبات دقت مضاعف GPU ضعیفی است (<span dir="ltr">1/32</span> سرعت FP32 آن)؛ روی A100 یا H100 انتظار بیشتری داشته باشید. آموزش‌های خودسازگار سود کمی می‌برند، چون حل‌کنندهٔ پواسون آن‌ها هنوز روی CPU اجرا می‌شود. همهٔ این عددها را می‌توان با <span dir="ltr">`python3 experiments/run_all.py`</span> بازتولید کرد (در ادامه).
+&rlm;T4 در محاسبات دقت مضاعف GPU ضعیفی است (<span dir="ltr">1/32</span> سرعت FP32 آن)؛ روی A100 یا H100 انتظار بیشتری داشته باشید. آموزش‌های خودسازگار سود کمی می‌برند، چون حل‌کنندهٔ پواسون آن‌ها هنوز روی CPU اجرا می‌شود. همهٔ این عددها را می‌توان با <span dir="ltr">`python3 experiments/run_all.py`</span> بازتولید کرد (در ادامه).
 
 ## آنچه اصلاح شده است
 
@@ -191,7 +191,7 @@ print(f"Bandgap: {CNT.gap():.4f} eV")  # 0.9795 eV
 
 <div dir="rtl">
 
-`build.sh` با POSIX `sh` ساده نوشته شده است، پس در جاهایی که tcsh نیست (Colab و Kaggle) هم اجرا می‌شود. اگر `nvcc` فهرست پیش‌فرض معماری‌ها را نپذیرفت، آن را تغییر دهید:
+&rlm;`build.sh` با POSIX `sh` ساده نوشته شده است، پس در جاهایی که tcsh نیست (Colab و Kaggle) هم اجرا می‌شود. اگر `nvcc` فهرست پیش‌فرض معماری‌ها را نپذیرفت، آن را تغییر دهید:
 
 </div>
 
@@ -302,7 +302,7 @@ sh test/gpu_emulation/run_test.sh
 
 <a id="gpu-limits"></a>
 
-### GPU کجا کمک می‌کند و کجا نه
+### &rlm;GPU کجا کمک می‌کند و کجا نه
 
 اندازه‌گیری روی T4 در Colab (با ۲ رشتهٔ CPU): نتایج CPU و GPU در کل مجموعه‌آزمایش‌ها همخوان‌اند و افزاره‌های بزرگ روی GPU بسیار سریع‌ترند.
 
@@ -407,7 +407,7 @@ python3 experiments/run_all.py             # full sizes
 
 ## قدردانی
 
-- **NanoTCAD ViDES اصلی**: Gianluca Fiori و Giuseppe Iannaccone، دانشگاه پیزا
+- &rlm;**NanoTCAD ViDES اصلی**: Gianluca Fiori و Giuseppe Iannaccone، دانشگاه پیزا
   - سایت: [vides.nanotcad.com/vides](http://vides.nanotcad.com/vides/)
   - مقاله: <span dir="ltr">D. Marian, E. G. Marin, M. Perucchini, G. Iannaccone and G. Fiori, "Multi-scale simulations of two dimensional material based devices: the NanoTCAD ViDES suite", *J. Comput. Electron.* 22, 1327-1337 (2023)</span>، [doi:10.1007/s10825-023-02048-2](https://doi.org/10.1007/s10825-023-02048-2)
 - **اصلاحات Python 3.13 / NumPy 2.x / GCC 14**: Manish Jagdish Thatte ([GitHub](https://github.com/manishthatte/NanoTCAD_ViDES))

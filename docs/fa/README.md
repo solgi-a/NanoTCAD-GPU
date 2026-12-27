@@ -10,6 +10,6 @@
 | [مرجع کامل](full-reference.md) | همهٔ جزئیات این نسخه: تغییرات، رفع اشکال‌ها، بخش GPU، تنظیمات، سنجش سرعت و اعتبارسنجی |
 | [آزمایش‌ها (انگلیسی)](../../experiments/README.md) | مجموعه‌آزمون‌های مقایسهٔ CPU و GPU و روش اجرای آن‌ها |
 
-[English version](../README.md) · [صفحهٔ اصلی پروژه](../../README.md)
+&rlm;[English version](../README.md) · [صفحهٔ اصلی پروژه](../../README.md)
 
 </div>
