@@ -12,7 +12,7 @@ python3 experiments/run_all.py                # full sizes
 In Colab or Jupyter, run it inside the kernel so the figures appear inline:
 
 ```python
-%cd /content/NanoTCAD_ViDES
+%cd /content/NANO-TCAD-VIDES-GPU
 %run experiments/run_all.py --quick
 ```
 
